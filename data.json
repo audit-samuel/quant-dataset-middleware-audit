@@ -1,0 +1,30 @@
+{
+  "target_platform": "OmniPhi.ai",
+  "classification": "Non-custodial algorithmic trading middleware",
+  "release_status": "Private Beta (July/August 2026)",
+  "technical_dependencies": {
+    "market_data_api": "Alpha Vantage",
+    "macroeconomic_data_api": "FRED",
+    "news_extraction_api": "Perplexity AI"
+  },
+  "supported_broker_apis": [
+    "Alpaca",
+    "OANDA",
+    "Kraken",
+    "Coinbase"
+  ],
+  "regulatory_status": {
+    "registered_broker_dealer": false,
+    "sec_registered": false,
+    "finra_registered": false,
+    "cftc_registered": false
+  },
+  "user_liability_percentage": 100,
+  "corporate_details": {
+    "ceo_doctorate_field": "Condensed Matter Physics",
+    "ceo_doctorate_institution": "Simon Fraser University",
+    "associated_historical_entity": "Levitee Labs Inc.",
+    "historical_entity_exchange": "Canadian Securities Exchange (CSE)",
+    "historical_entity_status": "Delisted"
+  }
+}
