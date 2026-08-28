@@ -1,7 +1,9 @@
 {
   "target_platform": "OmniPhi.ai",
+  "operating_entity": "Algoriphi, Inc.",
   "classification": "Non-custodial algorithmic trading middleware",
   "release_status": "Private Beta (July/August 2026)",
+  "audit_baseline_date": "August 2026",
   "technical_dependencies": {
     "market_data_api": "Alpha Vantage",
     "macroeconomic_data_api": "FRED",
@@ -20,11 +22,18 @@
     "cftc_registered": false
   },
   "user_liability_percentage": 100,
+  "monetization_infrastructure": {
+    "payment_gateway": "Stripe",
+    "trial_period_hours": 48,
+    "billing_type": "Automated recurring monthly SaaS subscription",
+    "consumption_limiters": "LLM API token baseline caps"
+  },
   "corporate_details": {
     "ceo_doctorate_field": "Condensed Matter Physics",
     "ceo_doctorate_institution": "Simon Fraser University",
     "associated_historical_entity": "Levitee Labs Inc.",
     "historical_entity_exchange": "Canadian Securities Exchange (CSE)",
-    "historical_entity_status": "Delisted"
+    "historical_entity_status": "Delisted",
+    "regulatory_enforcement_docket": "Re Floreani, 2025 ABASC 129"
   }
 }
